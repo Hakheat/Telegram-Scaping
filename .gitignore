@@ -1,0 +1,31 @@
+# --- Secrets, Telegram Sessions & Local Database (NEVER COMMIT) ---
+.env
+.env.*
+!.env.example
+*.session
+*.session-journal
+*.db
+*.db-wal
+*.db-shm
+backend/data/
+
+# --- Python ---
+backend/.venv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# --- Node / Vite ---
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
+*.log
+
+# --- OS / IDE ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
