@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { KeyRound, PlusCircle, Trash2 } from "lucide-react";
+import { ExternalLink, KeyRound, PlusCircle, Trash2 } from "lucide-react";
 import { api } from "../api";
 
 export default function AccountsView({ accounts, onRefresh, t }) {
@@ -104,6 +104,31 @@ export default function AccountsView({ accounts, onRefresh, t }) {
 
         {step === "credentials" ? (
           <form onSubmit={handleSendCode}>
+            <div className="info-callout">
+              <div className="info-callout-title">{t("accounts.apiHelpTitle")}</div>
+              <p className="info-callout-desc">{t("accounts.apiHelpDesc")}</p>
+              <div className="info-callout-actions">
+                <a
+                  href="https://my.telegram.org/auth"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-secondary btn-sm"
+                >
+                  <ExternalLink size={13} />
+                  {t("accounts.telegramLoginLink")}
+                </a>
+                <a
+                  href="https://my.telegram.org/apps"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-outline-accent btn-sm"
+                >
+                  <ExternalLink size={13} />
+                  {t("accounts.getApiKeysLink")}
+                </a>
+              </div>
+            </div>
+
             <div className="field">
               <label>{t("accounts.phoneLabel")}</label>
               <input
@@ -118,7 +143,18 @@ export default function AccountsView({ accounts, onRefresh, t }) {
               </span>
             </div>
             <div className="field">
-              <label>{t("accounts.apiIdLabel")}</label>
+              <div className="field-label-row">
+                <label>{t("accounts.apiIdLabel")}</label>
+                <a
+                  href="https://my.telegram.org/apps"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-link"
+                >
+                  {t("accounts.openMyTelegram")}
+                  <ExternalLink size={11} />
+                </a>
+              </div>
               <input
                 className="input"
                 type="number"
@@ -129,7 +165,18 @@ export default function AccountsView({ accounts, onRefresh, t }) {
               />
             </div>
             <div className="field">
-              <label>{t("accounts.apiHashLabel")}</label>
+              <div className="field-label-row">
+                <label>{t("accounts.apiHashLabel")}</label>
+                <a
+                  href="https://my.telegram.org/apps"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-link"
+                >
+                  {t("accounts.getApiKeysLink")}
+                  <ExternalLink size={11} />
+                </a>
+              </div>
               <input
                 className="input"
                 placeholder={t("accounts.apiHashPlaceholder")}

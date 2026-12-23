@@ -1,6 +1,7 @@
 import {
   Activity,
   Download,
+  ExternalLink,
   LayoutDashboard,
   Send,
   ShieldCheck,
@@ -70,6 +71,16 @@ export default function Sidebar({
             );
           })}
         </nav>
+
+        <a
+          href="https://my.telegram.org/apps"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="nav-item nav-item-external"
+        >
+          <ExternalLink size={16} />
+          <span>{t("sidebar.getApiLink")}</span>
+        </a>
 
         <div className="sidebar-footer">
           <span className={`status-dot ${backendOnline ? "online" : "offline"}`} />

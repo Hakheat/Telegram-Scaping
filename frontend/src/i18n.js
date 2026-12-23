@@ -15,6 +15,7 @@ export const TRANSLATIONS = {
     sidebar: {
       backendOnline: "Python API Connected",
       backendOffline: "Backend Offline",
+      getApiLink: "Get API ID & Hash",
     },
     header: {
       autoAddRunning: "Auto-Add Running",
@@ -116,6 +117,11 @@ export const TRANSLATIONS = {
       apiIdPlaceholder: "e.g. 12345678",
       apiHashLabel: "Telegram API Hash",
       apiHashPlaceholder: "32-character API Hash from my.telegram.org",
+      apiHelpTitle: "Need an API ID & API Hash?",
+      apiHelpDesc: "Log in with your phone number on my.telegram.org, open API development tools, and copy your App api_id and App api_hash.",
+      telegramLoginLink: "Telegram Login",
+      getApiKeysLink: "Get API ID & Hash",
+      openMyTelegram: "my.telegram.org",
       sendCode: "Send Verification Code",
       sendingCode: "Sending Code...",
       otpLabel: "Telegram Verification Code",
@@ -270,6 +276,7 @@ export const TRANSLATIONS = {
     sidebar: {
       backendOnline: "បានភ្ជាប់ម៉ាស៊ីនមេរួចរាល់",
       backendOffline: "ម៉ាស៊ីនមេមិនដំណើរការ",
+      getApiLink: "យក API ID & Hash",
     },
     header: {
       autoAddRunning: "កំពុងបញ្ចូលសមាជិក",
@@ -371,6 +378,11 @@ export const TRANSLATIONS = {
       apiIdPlaceholder: "ឧ. 12345678",
       apiHashLabel: "កូដសម្ងាត់កម្មវិធី",
       apiHashPlaceholder: "កូដ ៣២ តួអក្សរពីគេហទំព័រតេឡេក្រាម",
+      apiHelpTitle: "មិនទាន់មាន API ID និង API Hash?",
+      apiHelpDesc: "ចូលគណនីដោយលេខទូរស័ព្ទនៅលើ my.telegram.org បន្ទាប់មកបើក API development tools ដើម្បីចម្លង api_id និង api_hash របស់អ្នក។",
+      telegramLoginLink: "ចូលគណនី Telegram",
+      getApiKeysLink: "យក API ID & Hash",
+      openMyTelegram: "my.telegram.org",
       sendCode: "ផ្ញើកូដបញ្ជាក់",
       sendingCode: "កំពុងផ្ញើកូដ...",
       otpLabel: "កូដបញ្ជាក់ពីតេឡេក្រាម",
